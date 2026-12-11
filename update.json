@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "url": "https://raw.githubusercontent.com/kennydesignerhp-ai/kface/main/kface.rbz",
-  "notes": "- 1.0.2: Nút Cập nhật tự tải bản mới\n- 1.0.1: Icon Khối đục lõi"
+  "notes": "- 1.1.0: Thêm công cụ KOutline: tạo viền bao quanh ảnh nền trắng rồi dựng khối\n- 1.0.2: Nút Cập nhật tự tải bản mới\n- 1.0.1: Icon Khối đục lõi"
 }
